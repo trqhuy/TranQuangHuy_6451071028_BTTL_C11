@@ -1,0 +1,25 @@
+name: bt3
+description: "Bài 3 - To-do List + Backup JSON (SQLite + File) - Trần Quang Huy - 6451071028"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  path_provider: ^2.1.4   # ← BẮT BUỘC để lưu file JSON
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
